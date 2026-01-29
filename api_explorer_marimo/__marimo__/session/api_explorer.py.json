@@ -1,0 +1,164 @@
+{
+  "version": "1",
+  "metadata": {
+    "marimo_version": "0.19.6"
+  },
+  "cells": [
+    {
+      "id": "Hbol",
+      "code_hash": "4b15e43aed8281d1657bbadc8fc7a21e",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h1 id=\"api-explorer\">\ud83c\udf10 API Explorer</h1></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "GXWb",
+      "code_hash": "5ea409ce106c57c1371ef2d51926bab6",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "DBVS",
+      "code_hash": "bc8e3209b6c60ce70b818068d18bb64d",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='DBVS-0' random-id='86710270-2dca-02be-5a0c-0df5400cdca0'><marimo-text data-initial-value='&quot;https://jsonplaceholder.typicode.com/posts/1&quot;' data-label='&quot;&lt;span class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&gt;&lt;span class=&#92;&quot;paragraph&#92;&quot;&gt;API Endpoint&lt;/span&gt;&lt;/span&gt;&quot;' data-placeholder='&quot;Enter API URL&quot;' data-kind='&quot;text&quot;' data-full-width='false' data-disabled='false' data-debounce='true'></marimo-text></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "pnPk",
+      "code_hash": "6d6e47bb3edfa486f29dc0ad94d148e1",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='pnPk-0' random-id='8e2a2f90-6d79-c332-25c9-4f34de36d468'><marimo-dropdown data-initial-value='[&quot;GET&quot;]' data-label='&quot;&lt;span class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&gt;&lt;span class=&#92;&quot;paragraph&#92;&quot;&gt;HTTP Method&lt;/span&gt;&lt;/span&gt;&quot;' data-options='[&quot;GET&quot;,&quot;POST&quot;,&quot;PUT&quot;,&quot;DELETE&quot;,&quot;PATCH&quot;]' data-allow-select-none='false' data-searchable='false' data-full-width='false'></marimo-dropdown></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "NtUc",
+      "code_hash": "d9dfd058cf1e16f549b4a28afcaf77cb",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='NtUc-0' random-id='f6b0c6db-df6a-eafb-0fb9-0b0cd56f8a83'><marimo-text-area data-initial-value='&quot;{&#92;&quot;Content-Type&#92;&quot;: &#92;&quot;application/json&#92;&quot;}&quot;' data-label='&quot;&lt;span class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&gt;&lt;span class=&#92;&quot;paragraph&#92;&quot;&gt;Headers (JSON format)&lt;/span&gt;&lt;/span&gt;&quot;' data-placeholder='&quot;{&#92;&quot;Content-Type&#92;&quot;: &#92;&quot;application/json&#92;&quot;}&quot;' data-disabled='false' data-debounce='true' data-full-width='false'></marimo-text-area></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "ufsr",
+      "code_hash": "939ebfeadcb93f0a073cd13195d8d587",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='ufsr-0' random-id='eb1aeea1-779f-3524-e04d-dff22a2476d6'><marimo-text-area data-initial-value='&quot;{&#92;&quot;title&#92;&quot;: &#92;&quot;Test&#92;&quot;, &#92;&quot;body&#92;&quot;: &#92;&quot;Content&#92;&quot;, &#92;&quot;userId&#92;&quot;: 1}&quot;' data-label='&quot;&lt;span class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&gt;&lt;span class=&#92;&quot;paragraph&#92;&quot;&gt;Request Body (JSON)&lt;/span&gt;&lt;/span&gt;&quot;' data-placeholder='&quot;{&#92;&quot;key&#92;&quot;: &#92;&quot;value&#92;&quot;}&quot;' data-disabled='false' data-debounce='true' data-full-width='false'></marimo-text-area></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "YlDE",
+      "code_hash": "fc57ddc44169d33237b933077636bc84",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='YlDE-0' random-id='ee6ef037-aaa6-a60d-eac3-d1c4d8ef625c'><marimo-button data-initial-value='0' data-label='&quot;&lt;span class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&gt;&lt;span class=&#92;&quot;paragraph&#92;&quot;&gt;\ud83d\ude80 Send Request&lt;/span&gt;&lt;/span&gt;&quot;' data-kind='&quot;neutral&quot;' data-disabled='false' data-full-width='false'></marimo-button></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Pbcx",
+      "code_hash": "200b04b6ade60000818eb43f1f36ad22",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "QzpL",
+      "code_hash": "8985e3575b7b0ebc48143bd4ce7fa80e",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "CVGL",
+      "code_hash": "9d7a812dd3ed120b7065d24d3a085ab2",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "FUUq",
+      "code_hash": "6b913bd99f06c93078f3e7d42028b2bf",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "jlAC",
+      "code_hash": "c3a3a970751c5ac9900121bc77f3fc57",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"quick-test-apis\">\ud83c\udfaf Quick Test APIs</h2>\n<ul>\n<li><strong>JSONPlaceholder:</strong> <code>https://jsonplaceholder.typicode.com/posts/1</code></li>\n<li><strong>GitHub User:</strong> <code>https://api.github.com/users/faysal-MMII</code></li>\n<li><strong>Cat Facts:</strong> <code>https://catfact.ninja/fact</code></li>\n<li><strong>Random User:</strong> <code>https://randomuser.me/api/</code></li>\n<li><strong>Dog Image:</strong> <code>https://dog.ceo/api/breeds/image/random</code></li>\n</ul></span>"
+          }
+        }
+      ],
+      "console": []
+    }
+  ]
+}
